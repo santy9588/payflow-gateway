@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("/assets/fonts/BricolageGrotesque.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("/assets/fonts/Satoshi.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+    /* Page background: #F5F7FA */
+    --background: 0.968 0.006 240;
+    /* Cards: white */
+    --foreground: 0.2 0.02 250;
+    --card: 1 0 0;
+    --card-foreground: 0.2 0.02 250;
+    --popover: 1 0 0;
+    --popover-foreground: 0.2 0.02 250;
+    /* Primary: deep navy #0B1F3B */
+    --primary: 0.22 0.065 240;
+    --primary-foreground: 0.985 0 0;
+    /* Secondary: teal #20C997 */
+    --secondary: 0.75 0.15 170;
+    --secondary-foreground: 1 0 0;
+    /* Muted */
+    --muted: 0.93 0.008 240;
+    --muted-foreground: 0.55 0.02 250;
+    /* Accent: blue #2F80ED */
+    --accent: 0.59 0.17 250;
+    --accent-foreground: 1 0 0;
+    /* Destructive: #EF4444 */
+    --destructive: 0.63 0.22 27;
+    --destructive-foreground: 0.985 0 0;
+    /* Border: #E6EAF0 */
+    --border: 0.92 0.015 240;
+    --input: 0.92 0.015 240;
+    --ring: 0.59 0.17 250;
+    /* Charts */
+    --chart-1: 0.75 0.15 170;
+    --chart-2: 0.59 0.17 250;
+    --chart-3: 0.72 0.18 145;
+    --chart-4: 0.74 0.18 80;
+    --chart-5: 0.63 0.22 27;
+    /* Sidebar: near white */
+    --sidebar: 1 0 0;
+    --sidebar-foreground: 0.2 0.02 250;
+    --sidebar-primary: 0.22 0.065 240;
+    --sidebar-primary-foreground: 0.985 0 0;
+    --sidebar-accent: 0.968 0.006 240;
+    --sidebar-accent-foreground: 0.2 0.02 250;
+    --sidebar-border: 0.92 0.015 240;
+    --sidebar-ring: 0.59 0.17 250;
+    /* Custom */
+    --navy: 0.22 0.065 240;
+    --teal: 0.75 0.15 170;
+    --blue-accent: 0.59 0.17 250;
+    --success: 0.72 0.18 145;
+    --warning: 0.74 0.18 80;
+    --text-secondary: 0.55 0.02 250;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Satoshi", "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+}
